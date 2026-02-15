@@ -81,3 +81,5 @@ pip install -r requirements.txt
 python gradient_descent.py
 python tsne_pca.py
 
+
+# Note: 2026-02-15 - maintenance update
